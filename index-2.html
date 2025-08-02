@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>🚀 Caio Barros | Dev Full Stack & Linux</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+  <!-- Menu fixo dos 3 pontinhos -->
+  <nav class="menu-fixo" id="menuFixo">
+    <div class="menu-toggle" id="menuToggle" aria-label="Abrir menu" role="button" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul>
+      <li><a href="#sobre">Sobre Mim</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#experiencias">Experiências</a></li>
+      <li><a href="https://wa.me/5519974129679" target="_blank">Contato</a></li>
+    </ul>
+  </nav>
+
+
+
+  <!-- Cabeçalho do site com nome, função e foto -->
+  <header>
+    <div class="perfil">
+      <!-- Imagem de perfil (ajuste o caminho caso a imagem não apareça) -->
+      <img src="img/caio.jpg" alt="Sua Foto">
+      <div class="info">
+        <!-- Nome completo -->
+        <h1>Caio Henrique Barros da Silva</h1>
+        <!-- Área de atuação -->
+        <p>Desenvolvedor Web | Full Stack</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal do portfólio -->
+  <main>
+
+    <!-- Seção: Sobre Mim -->
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+
+      <input type="checkbox" id="toggleSobre" hidden>
+      <p class="sobre-texto">
+        Sou desenvolvedor full stack com ampla experiência em desenvolvimento de sistemas sob demanda, automações web
+        avançadas e integrações complexas. Tenho domínio sólido em linguagens como PHP, Bash, Python e JavaScript, que
+        utilizo para criar soluções robustas, escaláveis e eficientes.
+        <span class="mais-texto">
+          Atuo fortemente em infraestrutura Linux, com profundo conhecimento em administração, segurança, automação via
+          scripts Shell (Bash) e virtualização avançada com KVM, garantindo ambientes confiáveis para aplicações
+          críticas. Possuo vasta experiência na manutenção e modernização de sistemas legados em PHP, deploy em
+          servidores VPS e cloud, além de suporte técnico completo.
+
+          Tenho formação prática e técnica diversificada: além do desenvolvimento, sou soldador, eletricista e
+          operador/programador de tornos CNC, centros de usinagem e fresas, o que reforça minha capacidade de entender
+          sistemas complexos e multidisciplinares.
+
+          Sou especialista em cibersegurança, com foco em testes de invasão (pentest), hardening de servidores e
+          segurança de aplicações, assegurando proteção e alta disponibilidade. Faço parte da equipe do Rota 19, criando
+          soluções web e automações inteligentes para transporte por aplicativo.
+
+          Também sou fundador da JaguarHost, empresa dedicada à hospedagem de sites, VPS e registro de domínios, com
+          foco em infraestrutura de alta performance e escalabilidade.
+
+          Meu compromisso é entregar soluções completas, funcionais e confiáveis, combinando conhecimento técnico
+          avançado com ética e profissionalismo para superar expectativas e agregar valor real aos projetos.
+        </span>
+      </p>
+
+      <label for="toggleSobre" class="botao-leia-mais">Leia mais</label>
+    </section>
+
+    <section id="cursos">
+
+      <h2>Certificações e Cursos</h2>
+      <div class="curso">
+        <img src="img/4linux.png" alt="Logo da 4Linux" class="logo-curso">
+        <h3>Linux Beginners in Cloud (4Linux)</h3>
+        <p><strong>Carga horária:</strong> 20 horas</p>
+        <p><strong>Período:</strong> 23/08/2016 a 25/10/2021</p>
+        <p><strong>Instrutora:</strong> Gabriela de Lima Dias</p>
+      </div>
+
+      <div class="curso">
+        <img src="img/4linux.png" alt="Logo da 4Linux" class="logo-curso">
+        <h3>Pen Test – Técnicas de Intrusão em Redes Corporativas (4Linux)</h3>
+        <p><strong>Carga horária:</strong> 40 horas</p>
+        <p><strong>Período:</strong> 09/01/2017 a 13/01/2017</p>
+        <p><strong>Instrutor:</strong> Joatham Silva</p>
+      </div>
+
+      <div class="curso">
+        <img src="img/4linux.png" alt="Logo da 4Linux" class="logo-curso">
+        <h3>Linux Security Servers in Cloud (4Linux)</h3>
+        <p><strong>Carga horária:</strong> 40 horas</p>
+        <p><strong>Período:</strong> 05/11/2016 a 03/12/2016</p>
+        <p><strong>Instrutor:</strong> Antonio Thomacelli Gomes</p>
+      </div>
+
+      <div class="curso">
+        <img src="img/4linux.png" alt="Logo da 4Linux" class="logo-curso">
+        <h3>Linux Security SysAdmin in Cloud (4Linux)</h3>
+        <p><strong>Carga horária:</strong> 40 horas</p>
+        <p><strong>Período:</strong> 01/10/2016 a 29/10/2016</p>
+        <p><strong>Instrutor:</strong> Leonardo Mendes</p>
+      </div>
+
+      <div class="curso">
+        <img src="img/4linux.png" alt="Logo da 4Linux" class="logo-curso">
+        <h3>Linux Fundamentals in Cloud (4Linux)</h3>
+        <p><strong>Carga horária:</strong> 40 horas</p>
+        <p><strong>Período:</strong> 27/08/2016 a 24/09/2016</p>
+        <p><strong>Instrutor:</strong> Leonardo Mendes</p>
+      </div>
+
+      <div class="curso">
+        <img src="img/SENAI-logo.png" alt="Logo do SENAI" class="logo-curso">
+        <h3>Programação Python (SENAI)</h3>
+        <p><strong>Carga horária:</strong> 40 horas</p>
+        <p><strong>Período:</strong> Março/2025</p>
+        <p><strong>Professora:</strong> Inaiara</p>
+        <p><strong>Conteúdo:</strong> Fundamentos de Python, lógica, automação de rotinas e manipulação de arquivos.</p>
+      </div>
+
+
+      <div class="curso">
+        <img src="img/SENAI-logo.png" alt="Logo do SENAI" class="logo-curso">
+        <h3>Desenvolvimento com JavaScript (SENAI)</h3>
+        <p><strong>Carga horária:</strong> 40 horas</p>
+        <p><strong>Período:</strong> Em andamento (2025)</p>
+        <p><strong>Professora:</strong> Jakleline</p>
+        <p><strong>Conteúdo:</strong> Fundamentos de HTML, CSS e linguagem JavaScript aplicados ao desenvolvimento web.
+        </p>
+      </div>
+
+
+      <div class="curso">
+        <img src="img/google+senai-sf.png" alt="Google Cloud" class="logo-curso">
+        <h3>Implantação de Serviços de Inteligência Artificial em Nuvem - Google Cloud AI Foundations</h3>
+        <p><strong>Carga horária:</strong> 40 horas</p>
+        <p><strong>Período:</strong> Em andamento (2025)</p>
+        <p><strong>Instituição:</strong> Google Cloud</p>
+        <p><strong>Status:</strong> Em andamento</p>
+      </div>
+
+      <div class="curso">
+        <img src="img/google+senai-sf.png" alt="Google Cloud" class="logo-curso">
+        <h3>Fundamentos de Inteligência Artificial Generativa - Google Cloud</h3>
+        <p><strong>Carga horária:</strong> 30 horas</p>
+        <p><strong>Período:</strong> Em andamento (2025)</p>
+        <p><strong>Instituição:</strong> Google Cloud</p>
+        <p><strong>Status:</strong> Em andamento</p>
+      </div>
+
+      <div class="curso">
+        <img src="img/google+senai-sf.png" alt="Google Cloud" class="logo-curso">
+        <h3>Ética na Inteligência Artificial</h3>
+        <p><strong>Carga horária:</strong> 20 horas</p>
+        <p><strong>Período:</strong> Em andamento (2025)</p>
+        <p><strong>Instituição:</strong> Google Cloud</p>
+        <p><strong>Status:</strong> Em andamento</p>
+      </div>
+
+    </section>
+
+    <!-- Seção: Habilidades Técnicas -->
+    <section>
+      <h2>Habilidades Técnicas</h2>
+      <ul>
+        <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>Backend:</strong> Python, Node.js</li>
+        <li><strong>Banco de Dados:</strong> MySQL, SQLite</li>
+        <li><strong>Versionamento e Sistemas:</strong> Git, Linux, VPS</li>
+        <li><strong>Containers e Virtualização:</strong> Docker, KVM, LXC</li>
+        <li><strong>Ambientes Cloud:</strong> Instalação, configuração e segurança de servidores em nuvem <span
+            class="destaque">(Curso 4Linux – Cloud & Segurança)</span></li>
+        <li><strong>Segurança da Informação:</strong> Práticas de hardening e testes de intrusão <span
+            class="destaque">(Curso Pen Test 4Linux)</span></li>
+        <li><strong>Automação de Rotinas:</strong> Scripts em Python para tarefas administrativas <span
+            class="destaque">(Curso SENAI – Programação Python)</span></li>
+      </ul>
+    </section>
+
+
+    <!-- Seção: Projetos Pessoais -->
+    <section id="projetos">
+      <h2>Projetos Pessoais</h2>
+
+      <!-- Projeto 1: Gerenciador de usuários -->
+      <p><strong>Gerenciador de usuários :</strong>
+        <a href="https://csp-hub-control-panel.lovable.app/login" target="_blank">
+          Sistema de login
+        </a> <!-- O fechamento do </a> estava fora do lugar antes -->
+      </p>
+
+      <!-- Projeto 2: Plataforma de freelancers -->
+      <p><strong>Freelancer:</strong>
+        <a href="https://ame-ia-cuidadores-conexao.lovable.app/" target="_blank">
+          Encontre um Freelancer
+        </a>
+      </p>
+
+      <!-- Projeto 3: Zap Delivery -->
+      <p><strong>Zap-delivery:</strong>
+        <a href="https://zap-delivery-central.lovable.app" target="_blank">
+          Sistema de pedidos automatizado via WhatsApp
+        </a>
+      </p>
+
+
+      <!-- Projeto 5: Jaguarhost -->
+      <p><strong>Jaguarhost:</strong>
+        <a href="https://jaguarhost.com.br" target="_blank">
+          Plataforma de Vendas de hospedagens e vps
+        </a>
+      </p>
+
+      <!-- Projeto 6: Rota19 app de Mobilidade urbana -->
+      <p><strong>Rota19:</strong>
+        <a href="https://rota19.com.br" target="_blank">
+          Plataforma de Mobilidade Urbana
+        </a>
+      </p>
+    </section>
+
+
+    <h2>Meus Projetos</h2>
+    <div class="carrossel-wrapper">
+      <div class="carrossel-auto" id="carrosselAuto">
+        <!-- Projetos (1ª rodada) -->
+        <div class="slide-projeto">
+          <a href="https://csp-hub-control-panel.lovable.app/login" target="_blank">
+            <img src="img/sistema financeiro.webp" alt="Sistema Financeiro">
+            <p>Sistema Financeiro</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://projeto.jaguarhost.com.br/" target="_blank">
+            <img src="img/projetos_pessoais.png" alt="Projetos pessoais">
+            <p>Projetos Pessoal</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://zap-delivery-central.lovable.app/" target="_blank">
+            <img src="img/botzap.webp" alt="Bot WhatsApp">
+            <p>Bot WhatsApp</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://jaguarhost.com.br" target="_blank">
+            <img src="img/logo-jaguar.png" alt="Loja Virtual Jaguar Host">
+            <p>JaguarHost vps e Hospedagem</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://rota19.com.br" target="_blank">
+            <img src="img/rota19.png" alt="Rota19">
+            <p>Rota 19 mobilidade Urbana</p>
+          </a>
+        </div>
+
+        <!-- loop -->
+        <div class="slide-projeto">
+          <a href="https://csp-hub-control-panel.lovable.app/login" target="_blank">
+            <img src="img/sistema financeiro.png" alt="Sistema Financeiro">
+            <p>Sistema Financeiro</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://projeto.jaguarhost.com.br/" target="_blank">
+            <img src="img/projetos_pessoais.png" alt="Projetos pessoais">
+            <p>Projetos Pessoal</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://zap-delivery-central.lovable.app/" target="_blank">
+            <img src="img/botzap.webp" alt="Bot WhatsApp">
+            <p>Bot WhatsApp</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://jaguarhost.com.br" target="_blank">
+            <img src="img/logo-jaguar.png" alt="Loja Virtual Jaguar Host">
+            <p>JaguarHost vps e Hospedagem</p>
+          </a>
+        </div>
+        <div class="slide-projeto">
+          <a href="https://rota19.com.br" target="_blank">
+            <img src="img/rota19.png" alt="Rota19">
+            <p>Rota 19 mobilidade Urbana</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    </section>
+
+    <!-- Seção: Experiências de Trabalho -->
+    <section id="experiencias">
+      <h2>Experiências de Trabalho</h2>
+      <p>
+        Atuo com hospedagem de sites, servidores dedicados, virtualização (KVM, LXC), manutenção de sistemas legados em
+        PHP e suporte técnico em sistemas sob demanda.
+        Faço parte da equipe do projeto Rota 19, contribuindo com soluções web, automações e infraestrutura.
+      </p>
+      <p>
+        Além disso, tenho experiência profissional como soldador, operador e programador de torno, centro de usinagem e
+        fresa CNC, eletricista, programador pentester e desenvolvedor de sistemas e sites sob demanda (incluindo
+        soluções SaaS personalizadas).
+        Atualmente, trabalho com virtualização avançada em KVM para ambientes de produção.
+      </p>
+    </section>
+
+    <!-- Seção: Contato -->
+    <section>
+      <h2>Contato</h2>
+
+      <!-- Link para enviar e-mail -->
+      <p>
+        E-mail:
+        <a href="mailto:caiobarrosyho@rota19.com.br">
+          caiobarrosyho@rota19.com.br
+        </a>
+      </p>
+
+      <!-- WhatsApp com ícone e link clicável -->
+      <p>
+        <img src="https://cdn-icons-png.flaticon.com/24/733/733585.png" alt="WhatsApp"
+          style="vertical-align:middle; width:20px; height:20px; margin-right:5px;">
+        <a href="https://wa.me/5519974129679" target="_blank">
+          (19) 97412-9679
+        </a>
+      </p>
+    </section>
+    <section class="ambientes">
+      <h2>Ambientes e Plataformas que tenho experiência</h2>
+      <div class="ambientes-grid">
+
+        <div>
+          <img src="https://cdn.worldvectorlogo.com/logos/aws-2.svg" alt="AWS EC2">
+          <p>AWS EC2</p>
+        </div>
+
+        <div>
+          <img src="img/ovh-icon.webp" alt="OVH">
+          <p>OVH</p>
+        </div>
+
+        <div>
+          <img src="https://assets.tsplus.net/f/1020006/1266x402/a368d28241/kvm-logo.png/m/filters:format(webp)"
+            alt="KVM Virtualização">
+          <p>Virtualizador KVM</p>
+        </div>
+
+        <div>
+          <img src="https://cdn.worldvectorlogo.com/logos/google-cloud-1.svg" alt="Google Cloud">
+          <p>Google Cloud</p>
+        </div>
+
+        <div>
+          <img src="img/proxmox_Logo.png" alt="Proxmox">
+          <p>Proxmox</p>
+        </div>
+
+        <div>
+          <img src="https://getdeploying.com/static/img/logos/contabo.e4fd0a52a454.png" alt="Contabo">
+          <p>Contabo</p>
+        </div>
+        <div>
+          <img src="img/hetzner-logo.png" alt="Hetzner">
+          <p>Hetzner</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-container">
+      <img src="img/caio.jpg" alt="Caio" class="footer-img">
+      <div class="footer-info">
+        <h3>Caio Henrique Barros da Silva</h3>
+        <p>Desenvolvedor Web | Full Stack</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/caio-henrique-barros-da-silva-0b8382358/" target="_blank" title="LinkedIn">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
+          </a>
+          <a href="https://github.com/caiobarrosyho" target="_blank" title="GitHub">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub">
+          </a>
+          <a href="https://twitter.com/" target="_blank" title="X">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/x.svg" alt="X">
+          </a>
+          <a href="https://facebook.com/caio.barros.silva.2025" target="_blank" title="Facebook">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+          </a>
+          <a href="https://instagram.com/caiobarrosyho" target="_blank" title="Instagram">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+          </a>
+          <a href="https://www.vivaolinux.com.br" target="_blank" title="Linux">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linux.svg" alt="Linux">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
